@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+inspection-settings.json
+lathe-inspection.json
+lathe-inspection.csv
